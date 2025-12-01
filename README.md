@@ -8,7 +8,7 @@
 
 **الإصدار الحالي:** v1.0.0
 
-[⬇️ تحميل APK](GITHUB_RELEASE_DOWNLOAD_LINK_HERE)
+[⬇️ تحميل APK](https://github.com/wailgabr/perfume-app/releases/latest/download/app-release.apk)
 
 ### خطوات التثبيت
 
